@@ -1,0 +1,5 @@
+method,median slope,q2.5,q97.5,share positive
+OLS,-0.405,-0.893,0.825,0.186
+Huber,-0.424,-0.925,2.02,0.242
+Theil-Sen,1.75,0.008,3.179,0.975
+LTS (400 resamples),3.015,-0.929,5.357,0.83
